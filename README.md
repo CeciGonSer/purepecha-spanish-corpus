@@ -37,25 +37,31 @@ For individual subcorpora, additionally cite the original sources (see Section 6
 ```python
 from datasets import load_dataset
 
-# From HuggingFace Hub (when released)
-corpus = load_dataset("CeciGonSer/purepecha-spanish-corpus")
+# From HuggingFace Hub
+bible = load_dataset("CeciGonSer/purepecha-spanish-corpus", "bible")
+bible_annotated = load_dataset("CeciGonSer/purepecha-spanish-corpus", "bible_annotated")
+constitution = load_dataset("CeciGonSer/purepecha-spanish-corpus", "constitution")
+chamoreau = load_dataset("CeciGonSer/purepecha-spanish-corpus", "chamoreau")
+chamoreau_annotated = load_dataset("CeciGonSer/purepecha-spanish-corpus", "chamoreau_annotated")
+narratives = load_dataset("CeciGonSer/purepecha-spanish-corpus", "narratives")
 
-# Or locally from pickle
+# Or locally from pickle (downloaded directly from the Hub, no need to clone the repo)
+from huggingface_hub import hf_hub_download
 import pickle
-with open('data/purepecha_corpus.pkl', 'rb') as f:
-    corpus = pickle.load(f)
 
-# Access individual subcorpora
-bible = corpus['bible']
-constitution = corpus['constitution']
-chamoreau = corpus['chamoreau']
-narratives = corpus['narratives']
+pkl_path = hf_hub_download(
+    repo_id="CeciGonSer/purepecha-spanish-corpus",
+    repo_type="dataset",
+    filename="bible/purepecha_bible.pkl"  # swap for any subcorpus, e.g. "chamoreau/purepecha_chamoreau_annotated.pkl"
+)
+with open(pkl_path, 'rb') as f:
+    bible_local = pickle.load(f)
 ```
 
 ### Explore annotated examples
 ```python
 # Chamoreau corpus includes full annotation
-annotated = corpus['chamoreau']['train']
+annotated = chamoreau_annotated['train']
 example = annotated[0]
 
 print(f"Spanish:      {example['es']}")
