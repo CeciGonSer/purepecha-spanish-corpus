@@ -306,4 +306,4 @@ This is v1.0.0-rc1. We welcome:
 
 **Last updated**: July 2026  
 **Repository**: https://github.com/CeciGonSer/purepecha-spanish-corpus  
-**Version**: 1.0.0-rc1
+**Version**: 1.0.2
