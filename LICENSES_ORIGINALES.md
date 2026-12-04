@@ -242,11 +242,11 @@ y Literarios, El Colegio de México.
 
 | Subcorpus | Copyright Holder | Original License | Redistribution | Covered by CC-BY-SA-4.0 | Notes |
 |-----------|------------------|------------------|-----------------|------------------|-------|
-| **Bible** | Mexican Bible Society | Copyright of the Mexican Bible Society | ⚠ Academic and scientific research only, under fair use principles, with attribution | ❌ No | Commercial use requires permission from the Mexican Bible Society |
-| **Constitution** | Mexican Government | Public domain | ✅ Permitted (public domain) | ✅ Yes | Official governmental document |
-| **Chamoreau** | Kw'anískuyarhani Group / Chamoreau | Academic-use copyright | ⚠ With proper citation | ✅ Yes | Published scholarly work; academic use standard |
-| **Narratives** | CONACULTA / Mexican Govt | Public domain / open access | ✅ Permitted (public domain) | ✅ Yes | Official cultural documentation |
-| **Multilingual** | El Colegio de México | Restricted (consultation only) | ❌ Not permitted | ❌ No | Redistribution requires Colmex permission |
+| **Bible** | Mexican Bible Society | Copyright of the Mexican Bible Society | ⚠ Academic and scientific research only, under fair use principles, with attribution | No | Commercial use requires permission from the Mexican Bible Society |
+| **Constitution** | Mexican Government | Public domain |  Permitted (public domain) |  Yes | Official governmental document |
+| **Chamoreau** | Kw'anískuyarhani Group / Chamoreau | Academic-use copyright | ⚠ With proper citation |  Yes | Published scholarly work; academic use standard |
+| **Narratives** | CONACULTA / Mexican Govt | Public domain / open access |  Permitted (public domain) |  Yes | Official cultural documentation |
+| **Multilingual** | El Colegio de México | Restricted (consultation only) |  Not permitted |  No | Redistribution requires Colmex permission |
 
 ---
 
