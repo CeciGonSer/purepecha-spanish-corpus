@@ -9,7 +9,7 @@ A computational resource for **Purépecha** (language isolate, ~128,344 speakers
 
 ---
 
-## 📖 Citation
+## Citation
 
 If you use this resource, please cite the companion paper:
 
@@ -73,15 +73,15 @@ print(f"Analysis:     {example['analisis_estrategico']}")
 
 ---
 
-## 📊 Corpus Overview
+## Corpus Overview
 
 | Subcorpus | Source | Pairs | Pur. Tokens | Sp. Tokens | Annotation | Dialect Clue | Release |
 |-----------|--------|-------|-------------|------------|------------|--------------|---------|
 | **Bible** | Diósïri Karakata P'urheepecha Jimbo (2011) | 5,159 | 75,273 | 95,821 | Partial (seg. + gloss, 1,000 train pairs) | Western Highland (pua) | ⚠ Academic research (fair use) |
-| **Constitution** | INALI 2017 (collegiate group of translators) | 1,549 | 55,722 | 66,837 | None | Mixed/transitional | ✅ CC-BY-SA |
-| **Chamoreau** | Hablemos purépecha (2009, pedagogical) | 841 | 2,762 | 3,351 | ✅ Full | Lake Pátzcuaro-affiliated | ✅ CC-BY-SA |
-| **Narratives** | Mondragón et al. (1995, traditional tales) | 162 | 6,033 | 7,481 | None | Multi-regional (4 regions) | ✅ CC-BY-SA |
-| **Multilingual** | Soriano García (2018, Archive Colmex) | 800 | 2,833 | 3,526 | None | Jarácuaro (Lake Pátzcuaro) | ❌ Restricted |
+| **Constitution** | INALI 2017 (collegiate group of translators) | 1,549 | 55,722 | 66,837 | None | Mixed/transitional |  CC-BY-SA |
+| **Chamoreau** | Hablemos purépecha (2009, pedagogical) | 841 | 2,762 | 3,351 |  Full | Lake Pátzcuaro-affiliated |  CC-BY-SA |
+| **Narratives** | Mondragón et al. (1995, traditional tales) | 162 | 6,033 | 7,481 | None | Multi-regional (4 regions) | CC-BY-SA |
+| **Multilingual** | Soriano García (2018, Archive Colmex) | 800 | 2,833 | 3,526 | None | Jarácuaro (Lake Pátzcuaro) |  Restricted |
 | **TOTAL** | — | 8,511 | 142,623 | 177,016 | 800 pairs | — | 7,711 released (2,552 CC-BY-SA + 5,159 academic fair use) |
 
 **Key findings** (from paper Section 3):
@@ -92,7 +92,7 @@ print(f"Analysis:     {example['analisis_estrategico']}")
 
 ---
 
-## 📝 Data Format & Structure
+## Data Format & Structure
 
 ### Directory structure
 ```
@@ -136,7 +136,7 @@ data/
 
 ---
 
-## 🏷️ Linguistic Annotation Layer
+## Linguistic Annotation Layer
 
 **Coverage**: 800 fully annotated Chamoreau pairs (Chamoreau + Multilingual overlap removed) and 1,000 Bible train pairs with segmentation and gloss only (no strategic analysis)  
 **Models used**: Gemini 2.5 Pro (segmentation/gloss) + Gemini 3 Flash with RAG (strategic analysis)  
@@ -169,7 +169,7 @@ For the annotation scheme and coverage per subcorpus, see [`ANNOTATION_STATUS.md
 
 ---
 
-## 🔬 Machine Translation Experiments
+## Machine Translation Experiments
 
 See Section 5 of the paper for full results. Key findings (with MarianMT + mBART):
 
@@ -187,7 +187,7 @@ See Section 5 of the paper for full results. Key findings (with MarianMT + mBART
 
 ---
 
-## 📚 Orthographic & Morphological Variation
+## Orthographic & Morphological Variation
 
 The paper (Sections 3.3–3.4) quantifies systematic variation across sources:
 
@@ -214,7 +214,7 @@ For detailed analysis, see Section 3.3 of the paper.
 
 ---
 
-## 📦 Release & Platforms
+## Release & Platforms
 
 The resource is available on three platforms for accessibility and permanence:
 
@@ -229,7 +229,7 @@ The resource is available on three platforms for accessibility and permanence:
 
 ---
 
-## 📋 License & Ethics
+## License & Ethics
 
 **License**: mixed, per subcorpus.
 
@@ -248,7 +248,7 @@ For original source licenses and attributions, see [`LICENSES_ORIGINALES.md`](LI
 
 ---
 
-## 🔧 Technical Details
+## Technical Details
 
 **Python version**: 3.8+  
 **Dependencies**: 
@@ -269,7 +269,7 @@ For original source licenses and attributions, see [`LICENSES_ORIGINALES.md`](LI
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 This is v1.0.0-rc1. We welcome:
 
@@ -280,7 +280,7 @@ This is v1.0.0-rc1. We welcome:
 
 ---
 
-## 📬 Contact
+## Contact
 
 **Curators**: Cecilia González-Servín, Olga Kolesnikova, Christian Maldonado Sifuentes  
 **Institution**: CIC-IPN (Centro de Investigación en Computación, Instituto Politécnico Nacional), Mexico City
@@ -290,7 +290,7 @@ This is v1.0.0-rc1. We welcome:
 
 ---
 
-## 🔗 Related Work
+## Related Work
 
 - **Companion papers** (this work is part of a series):
   - González-Servín et al. (2025): Transformer on synthetic verb conjugations
