@@ -10,7 +10,7 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 |-----------|------------|------------------|-----------|--------|------------|
 | **Bible** | 5,159 | Partial (seg. + gloss) | 19.4% (1,000/5,159 train) | ✅ Partial | 1,000 train / — |
 | **Constitution** | 1,549 | None | 0% | ⏸ Pending | — |
-| **Chamoreau** | 841 | ✅ **Full** | 100% | ✅ Complete | 480 / 160 |
+| **Chamoreau** | 841 | ✅ **Full** (800 pairs) | 95.1% (800/841) | ✅ Complete | 640 / 160 |
 | **Narratives** | 162 | None | 0% | ⏸ Pending | — |
 | **Multilingual** | 800 | ❌ Not released | — | — | — |
 | **TOTAL (released)** | 7,711 | — | 23.3% (1,800 pairs) | — | — |
@@ -18,6 +18,18 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 | **ANNOTATED SUBSET (Bible)** | **1,000** | ⚠ Partial (seg. + gloss only) | 19.4% | ✅ Complete | 1,000 / — |
 
 **Key note**: The annotation layer covers 1,800 pairs total: 800 fully annotated pairs from Chamoreau (segmentation + gloss + strategic analysis, deduplicated with Multilingual) and 1,000 partially annotated pairs from the Bible train set (segmentation + gloss only, no strategic analysis). This represents 23.3% of the released corpus (7,711 pairs).
+
+---
+
+## License by Subcorpus
+
+| Subcorpus | License |
+|-----------|---------|
+| Constitution, Chamoreau, Narratives (2,552 pairs) and their annotation layer | CC-BY-SA-4.0 |
+| Bible (5,159 pairs, including its 1,000 annotated pairs) | Academic and scientific research under fair use principles, with proper attribution; not covered by CC-BY-SA-4.0 |
+| Multilingual (800 pairs) | Not released |
+
+See [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md) for original sources and attribution.
 
 ---
 
@@ -29,7 +41,7 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 **Purépecha tokens**: 75,273  
 **Spanish tokens**: 95,821  
 **Mean sentence length (Pu)**: 14.59 tokens  
-**Annotation status**: ⏸ **None**
+**Annotation status**: ⚠ **Partial** (1,000 train pairs: segmentation + gloss only, no strategic analysis)
 
 **Source details**:
 - New Testament translation by Mexican Bible Society (2011)
@@ -37,7 +49,9 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 - ISO 639-3 code: pua (Western Highland Purépecha, administrative classification)
 - Orthography: Straight apostrophe ('), diaeresis ï for /ɨ/
 
-**Why no annotation**: Resource quota limitations on generative models during annotation phase. Bible can be annotated in future versions (process is reproducible and scalable).
+**Why only partial annotation**: Resource quota limitations on generative models during the annotation phase. The remaining Bible pairs can be annotated in future versions (the process is reproducible and scalable).
+
+**License**: Academic and scientific research under fair use principles, with proper attribution. Not covered by CC-BY-SA-4.0; this also applies to the 1,000 annotated pairs. See [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md).
 
 **Orthographic group**: Group 1 (Hispanic convention)
 
@@ -68,11 +82,11 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 ### 3. Chamoreau (Hablemos Purépecha. Wantee juchari anapu)
 
 **Subcorpus size**: 841 parallel pairs  
-**Annotated pairs**: 841 (100%)  
+**Annotated pairs**: 800 of 841 (95.1%), after deduplication with Multilingual  
 **Purépecha tokens**: 2,762 (untokenized), ~9,800 post-segmentation  
 **Spanish tokens**: 3,351  
 **Mean sentence length (Pu)**: 3.29 tokens  
-**Annotation status**: ✅ **Complete**
+**Annotation status**: ✅ **Complete** for the 800 annotated pairs
 
 **Source details**:
 - Pedagogical-descriptive work by Claudine Chamoreau (2009)
@@ -84,10 +98,10 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 - Linguistic provenance: Primarily Lake Pátzcuaro region (Jarácuaro, Ihuatzio, Pacanda, Urandén) + Sierra/Meseta + Cañada de los Once Pueblos + Tiríndaro area
 
 **Annotation coverage**:
-- **Morphological segmentation**: 841/841 (100%) ✅
-- **Interlinear gloss**: 841/841 (100%) ✅
-- **Strategic analysis**: 841/841 (100%) ✅
-- **Train/test split**: 480 train / 160 test (after deduplication with Multilingual)
+- **Morphological segmentation**: 800/841 (95.1%) ✅
+- **Interlinear gloss**: 800/841 (95.1%) ✅
+- **Strategic analysis**: 800/841 (95.1%) ✅
+- **Train/test split**: 640 train / 160 test (after deduplication with Multilingual)
 - **Format**: JSON + Pickle (DatasetDict)
 
 **Orthographic group**: Group 2 (Linguistic standard convention)
@@ -154,7 +168,7 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 
 ## Annotation Scheme (Summary)
 
-The 800 annotated pairs include three annotation levels:
+The 800 fully annotated Chamoreau pairs include three annotation levels; the 1,000 annotated Bible pairs include only levels 1 and 2:
 
 ### Level 1: Morphological Segmentation
 - Root + affixes separated by hyphens
@@ -181,18 +195,18 @@ The 800 annotated pairs include three annotation levels:
 - **Model**: Gemini 2.5 Pro via Google AI Studio
 - **Context**: Full Chamoreau (2009) grammar loaded as multimodal reference
 - **Input**: 50–100 parallel pairs per call, structured JSON output
-- **Coverage**: All 800 pairs
+- **Coverage**: All 800 Chamoreau pairs. The same process was applied to 1,000 Bible train pairs (segmentation and gloss only)
 
 ### Phase 2: Strategic Analysis (Gemini 3 Flash + RAG)
 - **Model**: Gemini 3 Flash via API
 - **Knowledge base**: Chamoreau manual fragmented into 1,000-char chunks (200-char overlap), vectorized with paraphrase-multilingual-MiniLM-L12-v2, indexed with FAISS
 - **Retrieval**: Top 3 chunks per pair
 - **Rationale**: Cost-efficient alternative to Phase 1 (20-call/day free limit on Gemini 3 Flash)
-- **Coverage**: All 800 pairs
+- **Coverage**: All 800 Chamoreau pairs. Not applied to the Bible pairs
 
 ### Post-processing
 - Deduplication: Chamoreau + Multilingual combined from ~1,641 → 800 unique pairs
-- Format verification: All three annotation levels present, no empty fields
+- Format verification (Chamoreau pairs): All three annotation levels present, no empty fields
 - Train/test split: 640 train / 160 test (fixed seed)
 
 ---
@@ -240,17 +254,16 @@ See Section 5.2 of the paper for detailed results. BLEU scores (Purépecha→Spa
 
 ---
 
-## Roadmap to v1.0.0 (Final Release)
+## Release Status
 
-- [x] Chamoreau corpus complete + full annotation
-- [ ] Narratives correction + restoration documentation (✅ complete, no annotation)
-- [ ] Quality validation (sample orthographic/morphological spot check)
-- [ ] HuggingFace Hub upload finalized
-- [ ] Zenodo DOI assigned
-- [ ] Official v1.0.0 release (July–September 2025 target)
+- [x] Corpus published on GitHub, Hugging Face, and Zenodo
+- [x] Chamoreau annotation layer (800 pairs, full) and Bible annotation layer (1,000 pairs, segmentation + gloss)
+- [x] Narratives orthographic restoration documented (no annotation)
+- [x] Paper submitted to Language Resources and Evaluation
+- [ ] Systematic quality validation by a Purépecha specialist (see Limitations)
 
 ### Future versions (v1.1+)
-- Annotation of Bible + Constitution (models, process scalable)
+- Completion of Bible annotation (1,000 pairs done) and annotation of Constitution (models, process scalable)
 - Possible inclusion of additional sources (if located + permissions obtained)
 - Human validation of strategic analysis by Purépecha specialist
 - Systematic evaluation of inter-annotator agreement (if multiple annotators)
@@ -294,6 +307,6 @@ corpus = load_dataset("CeciGonSer/purepecha-spanish-corpus")
 
 ---
 
-**Last updated**: June 21, 2025  
+**Last updated**: December 4, 2026  
 **Annotation scheme version**: 1.0  
-**Paper version**: Submitted to Language Resources and Evaluation (2025)
+**Paper version**: Submitted to Language Resources and Evaluation (2026)
