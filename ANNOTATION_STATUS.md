@@ -8,14 +8,14 @@ Comprehensive breakdown of morphological annotation completeness across the Pur�
 
 | Subcorpus | Total Pairs | Annotation Level | Coverage % | Status | Train/Test |
 |-----------|------------|------------------|-----------|--------|------------|
-| **Bible** | 5,159 | Partial (seg. + gloss) | 19.4% (1,000/5,159 train) | ✅ Partial | 1,000 train / — |
+| **Bible** | 5,159 | Partial (seg. + gloss) | 19.4% (1,000/5,159 train) |  Partial | 1,000 train / — |
 | **Constitution** | 1,549 | None | 0% | ⏸ Pending | — |
-| **Chamoreau** | 841 | ✅ **Full** (800 pairs) | 95.1% (800/841) | ✅ Complete | 640 / 160 |
+| **Chamoreau** | 841 |  **Full** (800 pairs) | 95.1% (800/841) |  Complete | 640 / 160 |
 | **Narratives** | 162 | None | 0% | ⏸ Pending | — |
-| **Multilingual** | 800 | ❌ Not released | — | — | — |
+| **Multilingual** | 800 |  Not released | — | — | — |
 | **TOTAL (released)** | 7,711 | — | 23.3% (1,800 pairs) | — | — |
-| **ANNOTATED SUBSET (Chamoreau)** | **800** | ✅ Full (seg. + gloss + analysis) | 100% | ✅ Complete | 640 / 160 |
-| **ANNOTATED SUBSET (Bible)** | **1,000** | ⚠ Partial (seg. + gloss only) | 19.4% | ✅ Complete | 1,000 / — |
+| **ANNOTATED SUBSET (Chamoreau)** | **800** |  Full (seg. + gloss + analysis) | 100% |  Complete | 640 / 160 |
+| **ANNOTATED SUBSET (Bible)** | **1,000** | ⚠ Partial (seg. + gloss only) | 19.4% |  Complete | 1,000 / — |
 
 **Key note**: The annotation layer covers 1,800 pairs total: 800 fully annotated pairs from Chamoreau (segmentation + gloss + strategic analysis, deduplicated with Multilingual) and 1,000 partially annotated pairs from the Bible train set (segmentation + gloss only, no strategic analysis). This represents 23.3% of the released corpus (7,711 pairs).
 
@@ -86,7 +86,7 @@ See [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md) for original sources and 
 **Purépecha tokens**: 2,762 (untokenized), ~9,800 post-segmentation  
 **Spanish tokens**: 3,351  
 **Mean sentence length (Pu)**: 3.29 tokens  
-**Annotation status**: ✅ **Complete** for the 800 annotated pairs
+**Annotation status**:  **Complete** for the 800 annotated pairs
 
 **Source details**:
 - Pedagogical-descriptive work by Claudine Chamoreau (2009)
@@ -98,9 +98,9 @@ See [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md) for original sources and 
 - Linguistic provenance: Primarily Lake Pátzcuaro region (Jarácuaro, Ihuatzio, Pacanda, Urandén) + Sierra/Meseta + Cañada de los Once Pueblos + Tiríndaro area
 
 **Annotation coverage**:
-- **Morphological segmentation**: 800/841 (95.1%) ✅
-- **Interlinear gloss**: 800/841 (95.1%) ✅
-- **Strategic analysis**: 800/841 (95.1%) ✅
+- **Morphological segmentation**: 800/841 (95.1%) 
+- **Interlinear gloss**: 800/841 (95.1%) 
+- **Strategic analysis**: 800/841 (95.1%) 
 - **Train/test split**: 640 train / 160 test (after deduplication with Multilingual)
 - **Format**: JSON + Pickle (DatasetDict)
 
