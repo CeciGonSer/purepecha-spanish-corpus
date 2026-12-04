@@ -3,7 +3,7 @@
 A computational resource for **Purépecha** (language isolate, ~128,344 speakers, Michoacán, Mexico) featuring **8,511 sentence pairs** compiled from five sources with quantified orthographic and morphological variation, plus a reproducible linguistic annotation pipeline.
 
 **Status**: v1.0.0-rc1 (pre-release candidate)  
-**License**: [CC-BY-SA-4.0](LICENSE)  
+**License**: Mixed, per subcorpus. Constitution, Chamoreau, and Narratives: [CC-BY-SA-4.0](LICENSE). Bible: academic and scientific research under fair use principles with proper attribution, not covered by CC-BY-SA-4.0 (see [LICENSES_ORIGINALES.md](LICENSES_ORIGINALES.md)).  
 **Languages**: Purépecha–Spanish (parallel)  
 **Annotation Layer**: 1,800 pairs (23.3% of corpus): 800 fully annotated (Chamoreau; segmentation + gloss + strategic analysis) and 1,000 partially annotated (Bible train set; segmentation + gloss only)
 
@@ -27,7 +27,7 @@ If you use this resource, please cite the companion paper:
 }
 ```
 
-For individual subcorpora, additionally cite the original sources (see Section 6.3 of the paper and [`docs/SOURCES.md`](docs/SOURCES.md)).
+For individual subcorpora, additionally cite the original sources (see Section 6.3 of the paper and [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md)).
 
 ---
 
@@ -79,12 +79,12 @@ For detailed loading and processing code, see [`scripts/load_dataset.py`](script
 
 | Subcorpus | Source | Pairs | Pur. Tokens | Sp. Tokens | Annotation | Dialect Clue | Release |
 |-----------|--------|-------|-------------|------------|------------|--------------|---------|
-| **Bible** | Diósïri Karakata P'urheepecha Jimbo (2011) | 5,159 | 75,273 | 95,821 | Partial (seg. + gloss, 1,000 train pairs) | Western Highland (pua) | ✅ CC-BY-SA |
+| **Bible** | Diósïri Karakata P'urheepecha Jimbo (2011) | 5,159 | 75,273 | 95,821 | Partial (seg. + gloss, 1,000 train pairs) | Western Highland (pua) | ⚠ Academic research (fair use) |
 | **Constitution** | INALI 2017 (collegiate group of translators) | 1,549 | 55,722 | 66,837 | None | Mixed/transitional | ✅ CC-BY-SA |
 | **Chamoreau** | Hablemos purépecha (2009, pedagogical) | 841 | 2,762 | 3,351 | ✅ Full | Lake Pátzcuaro-affiliated | ✅ CC-BY-SA |
 | **Narratives** | Mondragón et al. (1995, traditional tales) | 162 | 6,033 | 7,481 | None | Multi-regional (4 regions) | ✅ CC-BY-SA |
 | **Multilingual** | Soriano García (2018, Archive Colmex) | 800 | 2,833 | 3,526 | None | Jarácuaro (Lake Pátzcuaro) | ❌ Restricted |
-| **TOTAL** | — | 8,511 | 142,623 | 177,016 | 800 pairs | — | 7,711 released |
+| **TOTAL** | — | 8,511 | 142,623 | 177,016 | 800 pairs | — | 7,711 released (2,552 CC-BY-SA + 5,159 academic fair use) |
 
 **Key findings** (from paper Section 3):
 - **Three orthographic convention groups** identifiable by /w/, /j/, and /ŋ/ treatment (Section 3.3)
@@ -233,9 +233,11 @@ The resource is available on three platforms for accessibility and permanence:
 
 ## 📋 License & Ethics
 
-**License**: CC-BY-SA-4.0  
-- **You can**: Share, adapt, use commercially
-- **You must**: Attribute, indicate changes, license derivatives under CC-BY-SA-4.0
+**License**: mixed, per subcorpus.
+
+- **CC-BY-SA-4.0** applies to the Constitution, Chamoreau, and Narratives subcorpora (2,552 pairs) and to the annotation layer derived from them. You can share and adapt (including commercially); you must attribute, indicate changes, and license derivatives under CC-BY-SA-4.0.
+- **Bible subcorpus** (5,159 pairs, including its 1,000-pair annotation layer): available for academic and scientific research under fair use principles, with proper attribution to both the original publication and this resource. It is **not** covered by CC-BY-SA-4.0; copyright remains with Sociedad Bíblica de México (2011).
+- **Multilingual subcorpus** (800 pairs): not distributed (restricted by the Archive of Indigenous Languages of Mexico, El Colegio de México).
 
 **Ethical commitments** (Section 6.4):
 1. Do not commercialize without community consultation (Intercultural Indigenous University of Michoacán, UIIM)
@@ -244,7 +246,7 @@ The resource is available on three platforms for accessibility and permanence:
 
 **Responsibility note**: Research team does not include Purépecha native speakers at publication. We explicitly invite speakers, linguists, and community representatives to contribute to future versions.
 
-For original source licenses and attributions, see [`docs/SOURCES_LICENSES.md`](docs/SOURCES_LICENSES.md).
+For original source licenses and attributions, see [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md).
 
 ---
 
@@ -266,7 +268,7 @@ For original source licenses and attributions, see [`docs/SOURCES_LICENSES.md`](
 
 - [`docs/annotation_scheme.md`](docs/annotation_scheme.md) — Full annotation specification with examples
 - [`docs/source_variation.md`](docs/source_variation.md) — Detailed orthographic and morphological variation analysis
-- [`docs/SOURCES_LICENSES.md`](docs/SOURCES_LICENSES.md) — Original source attribution and licenses per subcorpus
+- [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md) — Original source attribution and licenses per subcorpus
 - [`data/ANNOTATION_STATUS.md`](data/ANNOTATION_STATUS.md) — Annotation coverage by subcorpus
 - **Supplementary Jupyter notebook** — Reproducible code for all analyses, statistics, and experiments (`.ipynb` in repository root)
 
