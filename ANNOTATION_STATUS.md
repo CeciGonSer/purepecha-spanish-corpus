@@ -185,7 +185,7 @@ The 800 fully annotated Chamoreau pairs include three annotation levels; the 1,0
 - Documents word order changes, null arguments, idiomaticity, register shifts
 - **Important limitation**: Generated with access to reference Spanish translation (lexical leakage) — not suitable for blind training without regeneration
 
-**Full specification**: See [`docs/annotation_scheme.md`](docs/annotation_scheme.md)
+**Full specification**: See Section 4 of the paper
 
 ---
 

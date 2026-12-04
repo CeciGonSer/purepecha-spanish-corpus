@@ -71,8 +71,6 @@ print(f"Gloss:        {example['glosa']}")
 print(f"Analysis:     {example['analisis_estrategico']}")
 ```
 
-For detailed loading and processing code, see [`scripts/load_dataset.py`](scripts/load_dataset.py).
-
 ---
 
 ## 📊 Corpus Overview
@@ -167,7 +165,7 @@ Each annotated pair includes three levels:
 ### Important limitation
 **Lexical leakage**: Strategic analysis was generated with access to the reference Spanish translation. For training predictive models (inference without Spanish), regenerate this layer via blind process.
 
-For full specification, see [`docs/annotation_scheme.md`](docs/annotation_scheme.md).
+For the annotation scheme and coverage per subcorpus, see [`ANNOTATION_STATUS.md`](ANNOTATION_STATUS.md) and Section 4 of the paper.
 
 ---
 
@@ -212,7 +210,7 @@ The paper (Sections 3.3–3.4) quantifies systematic variation across sources:
 
 **Interpretation**: Variation reflects domain (legal vs. pedagogical vs. narrative), register (formal vs. didactic), orthographic convention (pre/post-2015 INALI), and genuine regional dialect differences — which this work does not attempt to separate.
 
-For detailed analysis, see [`docs/source_variation.md`](docs/source_variation.md).
+For detailed analysis, see Section 3.3 of the paper.
 
 ---
 
@@ -260,16 +258,13 @@ For original source licenses and attributions, see [`LICENSES_ORIGINALES.md`](LI
 
 **File formats**: pickle (native), JSON (universal), DatasetDict (HuggingFace)  
 **Total size**: ~15 MB (all subcorpora + annotation)  
-**Scripts**: See [`scripts/`](scripts/) for loading, processing, format conversion
 
 ---
 
 ## 📖 Documentation
 
-- [`docs/annotation_scheme.md`](docs/annotation_scheme.md) — Full annotation specification with examples
-- [`docs/source_variation.md`](docs/source_variation.md) — Detailed orthographic and morphological variation analysis
 - [`LICENSES_ORIGINALES.md`](LICENSES_ORIGINALES.md) — Original source attribution and licenses per subcorpus
-- [`data/ANNOTATION_STATUS.md`](data/ANNOTATION_STATUS.md) — Annotation coverage by subcorpus
+- [`ANNOTATION_STATUS.md`](ANNOTATION_STATUS.md) — Annotation coverage by subcorpus
 - **Supplementary Jupyter notebook** — Reproducible code for all analyses, statistics, and experiments (`.ipynb` in repository root)
 
 ---

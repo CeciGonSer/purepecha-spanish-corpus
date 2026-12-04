@@ -176,7 +176,7 @@ Lenguas de México series, vol. 12.
 
 **Note on our release**: Narratives were published as part of official governmental cultural documentation. Our release under CC-BY-SA-4.0 applies to our extraction, sentence-level segmentation, and compilation. Original publication is public domain.
 
-**Orthographic restoration note**: 87.7% of pairs were orthographically restored using original RTF source files (see paper Section 3.2.4 and [`data/narratives/RESTORATION_LOG.md`]). Remaining 20 pairs use available digital versions. This restoration is documented in our release with explicit marking per pair.
+**Orthographic restoration note**: 87.7% of pairs were orthographically restored using original RTF source files (see paper Section 3.2.4). Remaining 20 pairs use available digital versions. This restoration is documented in our release with explicit marking per pair.
 
 **Where to obtain original**: CONACULTA publications repository; academic libraries with Mexican cultural documentation collections
 
