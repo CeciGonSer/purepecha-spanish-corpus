@@ -14,7 +14,7 @@ A computational resource for **Purépecha** (language isolate, ~128,344 speakers
 If you use this resource, please cite the companion paper:
 
 ```bibtex
-@article{gonzalez2025purepecha,
+@article{gonzalez2026purepecha,
   author    = {González-Servín, Cecilia and Kolesnikova, Olga and Maldonado Sifuentes, Christian},
   title     = {Building Computational Resources for {P}urépecha: Parallel Corpus, 
               Morphological Annotation, and Quantitative Characterization of 
@@ -23,7 +23,7 @@ If you use this resource, please cite the companion paper:
   year      = {2026},
   note      = {Submitted to Language Resources and Evaluation, Special Focus on Less-Resourced Languages},
   url       = {https://github.com/CeciGonSer/purepecha-spanish-corpus},
-  doi       = {[Zenodo DOI pending publication]}
+  doi       = {10.5281/zenodo.21347714}
 }
 ```
 
@@ -138,7 +138,7 @@ data/
 
 ## 🏷️ Linguistic Annotation Layer
 
-**Coverage**: 800 deduplicated pairs (Chamoreau + Multilingual overlap removed)  
+**Coverage**: 800 fully annotated Chamoreau pairs (Chamoreau + Multilingual overlap removed) and 1,000 Bible train pairs with segmentation and gloss only (no strategic analysis)  
 **Models used**: Gemini 2.5 Pro (segmentation/gloss) + Gemini 3 Flash with RAG (strategic analysis)  
 **Process**: Reference-assisted annotation over Chamoreau grammar (2009)  
 
@@ -224,7 +224,7 @@ The resource is available on three platforms for accessibility and permanence:
 - **HuggingFace Hub** [`huggingface.co/datasets/CeciGonSer/purepecha-spanish-corpus`](https://huggingface.co/datasets/CeciGonSer/purepecha-spanish-corpus)  
   Direct loading: `load_dataset("CeciGonSer/purepecha-spanish-corpus")`
 
-- **Zenodo** [`zenodo.org/record/...`](https://zenodo.org)  
+- **Zenodo** [`10.5281/zenodo.21347714`](https://doi.org/10.5281/zenodo.21347714)  
   Permanent archival with DOI for citation; updated with each version
 
 ---
